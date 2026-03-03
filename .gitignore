@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Raycast
+.raycast/
+
+# Swift build artifacts
+swift/.build/
+swift/.swiftpm/
+.raycast-swift-build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Reference files
+reference/
+plan.md
+
+# Compiled Swift binary
+assets/compiled_raycast_swift
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
